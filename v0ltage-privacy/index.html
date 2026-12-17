@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy notice · v0ltage</title>
+<meta name="description" content="v0ltage privacy notice: what personal information is collected, why, and how it is kept.">
+<style>
+  :root {
+    --red: #A33134;
+    --red-dark: #7E2427;
+    --ink: #1C1B1C;
+    --body: #3A3836;
+    --muted: #5E5A57;
+    --line: #E4E1DE;
+    --ground: #F2F0EE;
+    --card: #FFFFFF;
+    --panel: #1C1B1C;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--ground);
+    color: var(--body);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  a { color: var(--red); overflow-wrap: anywhere; }
+  a:hover { color: var(--red-dark); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 32px 16px 48px; }
+  .card { background: var(--card); }
+  .card-inner { padding: 40px 48px; }
+  header.card-inner { padding-bottom: 0; }
+  .logo { width: 168px; height: auto; display: block; }
+  .rule { height: 4px; background: var(--red); margin-top: 32px; }
+  .eyebrow { margin: 0 0 12px; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--red); }
+  h1 { margin: 0 0 8px; font-size: 40px; line-height: 1.1; font-weight: 700; color: var(--ink); letter-spacing: -0.01em; }
+  .version { margin: 0 0 20px; font-size: 14px; color: var(--muted); }
+  .lead { margin: 0; font-size: 19px; color: var(--ink); }
+  h2 { margin: 0 0 12px; font-size: 22px; line-height: 1.3; font-weight: 650; color: var(--ink); }
+  h3 { margin: 0 0 8px; font-size: 18px; line-height: 1.35; font-weight: 650; color: var(--ink); }
+  section { padding-top: 32px; }
+  section + section { border-top: 1px solid var(--line); margin-top: 32px; }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-left: 22px; }
+  li { margin: 0 0 4px; }
+  ul ul { margin-top: 4px; }
+  .service { padding: 20px 0; border-bottom: 1px solid var(--line); }
+  .service:last-child { border-bottom: 0; padding-bottom: 0; }
+  .service:first-of-type { padding-top: 8px; }
+  .update {
+    background: var(--panel); color: #D9D6D3;
+    padding: 32px; margin-top: 32px;
+  }
+  .update .eyebrow { color: #E8A5A7; }
+  .update h2, .update h3 { color: #FFFFFF; }
+  .update a { color: #FFFFFF; }
+  .update .service { border-color: #3A3837; }
+  .src { font-size: 15px; color: var(--muted); }
+  .update .src { color: #BDB8B4; }
+
+  /* Contact form */
+  form { display: grid; gap: 16px; margin-top: 8px; }
+  label { display: block; font-size: 15px; font-weight: 600; color: var(--ink); margin-bottom: 6px; }
+  .opt { font-weight: 400; color: var(--muted); }
+  input[type="text"], input[type="email"], textarea {
+    width: 100%; font: inherit; font-size: 16px; color: var(--ink);
+    padding: 12px 14px; border: 1px solid #C9C4C0; border-radius: 0; background: #FFFFFF;
+  }
+  textarea { min-height: 140px; resize: vertical; }
+  input:focus, textarea:focus, button:focus-visible { outline: 3px solid rgba(163,49,52,0.35); outline-offset: 1px; border-color: var(--red); }
+  .hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+  button {
+    justify-self: start; font: inherit; font-size: 16px; font-weight: 600;
+    color: #FFFFFF; background: var(--red); border: 0; padding: 14px 26px; min-height: 48px; cursor: pointer;
+  }
+  button:hover { background: var(--red-dark); }
+  .button { display: inline-block; font-size: 16px; font-weight: 600; color: #FFFFFF; background: var(--red); text-decoration: none; padding: 14px 26px; min-height: 48px; }
+  .button:hover { background: var(--red-dark); color: #FFFFFF; }
+  .form-note { font-size: 14px; color: var(--muted); margin: 0; }
+
+  footer { padding: 20px 16px 0; text-align: center; font-size: 13px; color: var(--muted); }
+  .bottom-rule { height: 4px; background: var(--red); }
+
+  @media (max-width: 620px) {
+    .wrap { padding: 0 0 32px; }
+    .card-inner { padding: 28px 20px; }
+    .update { padding: 24px 20px; margin-left: -20px; margin-right: -20px; }
+    h1 { font-size: 32px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <main class="card">
+    <header class="card-inner">
+      <img class="logo" src="data:image/jpeg;base64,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/IoaV/15w/8AoArP/wCEB8C/9CX4e/8ABdD/APE10CIkUSxxoqIoCqqjAAHQAV14XDOje7vc8HPM7hmSgow5eW/Xvb/IdRRRXWfPBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAjMqIXdgqqMkk4AFfA37UP7XcmrtefDr4T6m8WngmHUtftnKtcdjFbsOQnYyDlui8cn75IDKVIBB4INfn9+03+yFqukazfeP/hRpb32kzs099odsmZbRjyzwqPvxnrsHK9gR0Bo9C/Zk/a60jxHo1l4D+KWqxWGvwKsFpq90wSHUFHCiRzwk3bJ4fr14P1+rKyhlYFSMgg8Gvw0ZSGZHUgglWVhyD3BFd/4S+N/xc8DWaWXhf4g63ZWafctGm8+FfokgZR+AFAWP2NrxL9oz4/6B8Gvh/d29tfQXHi+9haPTdORgzxswwJ5B/Ci9efvEADuR8Aap+1N8f8AV7I2tz8S9ShjYYJs4obZz/wONAw/A15NeXt5qOoTX+o3dxeXUzb5bi4kMkkh9WZiST9aAsRSyyTTPPPI0ksjF3djksxOST7k1+m37EfgC48H/s3rrmo27Q3viS6OohWGGFuAEhyPcBnHs4r5K/Zq/Zp1r4weJ7fX/EFnPZeB7SUNcXLgodQIP+ph9QejOOAMgc9P1Ft7eC1tIrW2iSGGJBHHGgwqKBgADsAKAZJRRRQIKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA8m+JH7Nnwh+KVxJfeIfDEdtqj9dU0xvs1wT6sV+Vz/vg18+a3/wTw015y/hv4nXkEZPEWo6csxH/AAJHTP5V9uUUAfBsH/BO7VDcL9q+KtoIs/MYtIYtj2zNivWvAH7D/wAIfCN5FqHiA3/i+8jO4LqRCW2ex8lOG+jFh7V9MUUBcitrW2srKKzs7eK3t4UEccMKBERQMAKo4AHoKloooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA//2Q==" alt="v0ltage" width="168" height="65">
+      <div class="rule"></div>
+    </header>
+
+    <div class="card-inner">
+      <h1>Privacy notice</h1>
+      <p class="version">2026 v3 · Updated 14.12.2026</p>
+      <p class="lead">Some personal information is needed to provide support services.</p>
+
+      <section>
+        <h2>What information is collected</h2>
+        <ul>
+          <li>Name, address and contact details</li>
+          <li>Email correspondence</li>
+          <li>Work log</li>
+          <li>Administrative usernames and passwords</li>
+          <li>Relevant information required to deliver technical support</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Why this information is collected</h2>
+        <p>To function as your support provider:</p>
+        <ul>
+          <li>Correspondence (including updates and security information)</li>
+          <li>Invoicing</li>
+          <li>Administration of support services:
+            <ul>
+              <li>Setup accounts (for example new email user)</li>
+              <li>Help users (for example fixing software or setup issues)</li>
+              <li>Maintenance (for example password reset or system updates)</li>
+              <li>Liaise with your technology providers (for example Microsoft 365, domain registrars etc)</li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>How this information is kept</h2>
+        <p>Always maintained with a high level of security to prevent unauthorised access and mitigate risk of data breaches.</p>
+      </section>
+
+      <div class="update">
+        <p class="eyebrow">Update 14.12.2026 v3</p>
+
+        <div class="service">
+          <h3>Microsoft 365 Management Services</h3>
+          <p>To improve security monitoring and management of your Microsoft 365 tenancy, v0ltage is implementing Microsoft's multi-tenant administration platform, Microsoft Lighthouse. This enables enhanced security oversight, faster response and improved service.</p>
+          <p>Where v0ltage provides Microsoft 365 administration, support or security services and where necessary to provide these services, this may involve accessing:</p>
+          <ul>
+            <li>Customer tenant information</li>
+            <li>User account information</li>
+            <li>Security configuration</li>
+            <li>Audit information</li>
+            <li>Service usage information</li>
+          </ul>
+          <p>Administrative access is governed through Microsoft role-based access controls and Microsoft Granular Delegated Admin Privileges (GDAP).</p>
+          <p class="src">You can find more information about how Microsoft processes data in Lighthouse here: <a href="https://learn.microsoft.com/en-us/microsoft-365/lighthouse/m365-lighthouse-data-privacy-and-compliance?view=o365-worldwide">Lighthouse Privacy Statement</a></p>
+        </div>
+
+        <div class="service">
+          <h3>Microsoft Defender Management Services</h3>
+          <p>Where v0ltage provides Microsoft Defender administration.</p>
+          <p class="src"><a href="https://learn.microsoft.com/en-us/defender-endpoint/data-storage-privacy">Microsoft Defender for Endpoint data storage and privacy</a></p>
+        </div>
+
+        <div class="service">
+          <h3>Huntress Management Services</h3>
+          <p>Where v0ltage provides Huntress administration.</p>
+          <p class="src">General Privacy: <a href="https://www.huntress.com/privacy-policy">huntress.com/privacy-policy</a><br>
+          Other Documents: <a href="https://trust.huntress.com">trust.huntress.com</a> (Includes Data Processing Agreement)</p>
+        </div>
+      </div>
+
+      <section>
+        <h2>Services used to support you</h2>
+        <p class="version" style="margin-bottom:0">Version v2</p>
+
+        <div class="service">
+          <h3>Microsoft 365</h3>
+          <ul>
+            <li>Email, document storage, and collaboration services.</li>
+            <li>Work logs (OneNote)</li>
+          </ul>
+          <p>Microsoft acts as a data processor and may process personal data in order to provide these services.</p>
+          <p class="src">You can find more information about how Microsoft processes personal data in its privacy statement: <a href="https://www.microsoft.com/en-gb/privacy/privacystatement">microsoft.com/en-gb/privacy/privacystatement</a></p>
+        </div>
+
+        <div class="service">
+          <h3>Klaviyo</h3>
+          <ul>
+            <li>Email notifications and updates including security alerts</li>
+          </ul>
+          <p>Klaviyo acts as a data processor and processes some personal data in order to provide these services.</p>
+          <p>Klaviyo is based in the United States and may transfer personal data outside the UK. Appropriate safeguards are in place, including standard contractual clauses and participation in relevant data transfer frameworks.</p>
+          <p>It generally does not process email content or customer data directly.</p>
+          <p class="src">You can find more information about how Klaviyo processes personal data in its privacy notice: <a href="https://privacy.klaviyo.com/policies/?name=klaviyo-privacy-policy">privacy.klaviyo.com</a></p>
+        </div>
+
+        <div class="service">
+          <h3>Power DMARC</h3>
+          <ul>
+            <li>Domain email security to provide email authentication monitoring and security services.</li>
+          </ul>
+          <p>PowerDMARC processes limited data in order to monitor domain activity and protect against email spoofing and related threats.</p>
+          <p>PowerDMARC primarily processes technical data such as email authentication reports and does not access email content.</p>
+          <p class="src">You can find more information about how PowerDMARC processes personal data in its privacy policy: <a href="https://powerdmarc.com/privacy-policy/">powerdmarc.com/privacy-policy</a></p>
+        </div>
+
+        <div class="service">
+          <h3>mSecure</h3>
+          <ul>
+            <li>Password manager and secure data storage solution.</li>
+          </ul>
+          <p>mSecure processes limited personal data in order to provide secure storage, synchronisation, and management of sensitive information.</p>
+          <p class="src">You can find more information about how mSecure processes personal data in its privacy statement: <a href="https://www.msecure.com/privacy-statement">msecure.com/privacy-statement</a></p>
+        </div>
+
+        <div class="service">
+          <h3>TeamViewer</h3>
+          <ul>
+            <li>Remote access and support.</li>
+          </ul>
+          <p>TeamViewer acts as a data processor and may process personal data in order to establish and manage secure remote connections between devices. This may include connection metadata such as IP addresses, device identifiers, and session information.</p>
+          <p>During remote support sessions, it may be possible to view information displayed on a device, which could include personal data. Access is controlled and limited to what is necessary to provide support. It is recommended to save and close any personal and / or financial information before a remote session.</p>
+          <p class="src">You can find more information about how TeamViewer processes personal data in its privacy notice: <a href="https://www.teamviewer.com/en-us/legal/privacy-and-cookies/">teamviewer.com/legal/privacy-and-cookies</a></p>
+        </div>
+
+      </section>
+
+      <section>
+        <h2>Recommended products and services</h2>
+        <p>Sometimes I will recommend products or services such as:</p>
+        <ul>
+          <li>BitDefender</li>
+          <li>1Password</li>
+        </ul>
+        <p>In this case please refer directly to their website for privacy policies or ask for sign posting.</p>
+      </section>
+
+      <section>
+        <h2>How long this information is kept</h2>
+        <p>For as long as services are active and for as long as legally required.</p>
+      </section>
+
+      <section>
+        <h2>Who this information is shared with</h2>
+        <p>No information is shared unless there is a legal basis for the request.</p>
+      </section>
+
+      <section id="contact">
+        <h2>Questions</h2>
+        <p>Please email me if you have any questions.</p>
+      </section>
+    </div>
+    <div class="bottom-rule"></div>
+  </main>
+  <footer>v0ltage · Privacy notice 2026 v3</footer>
+</div>
+</body>
+</html>
